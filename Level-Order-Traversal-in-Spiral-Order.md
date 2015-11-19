@@ -1,9 +1,10 @@
-              0+--------+
-                        |
-+------+1          2<---+
-|
-+-->3      4   5       6
+              0
+                        
+        1          2
+ 
+    3      4   5       6
 
+  
 Level Order Traversal in Spiral Order: 0, 2, 1, 3, 4, 5, 6
 
 We use a queue and an array. Assume we are already at a certain level in the binary tree, then do the following steps:  
