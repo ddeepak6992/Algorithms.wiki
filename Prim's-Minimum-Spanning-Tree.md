@@ -1,1 +1,1 @@
-Prim's Minimum Spanning Tree
+![](http://d1gjlxt8vb0knt.cloudfront.net//wp-content/uploads/Fig-11.jpg)
