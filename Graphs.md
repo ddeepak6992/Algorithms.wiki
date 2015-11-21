@@ -11,3 +11,5 @@
 * **Detect cycle in a graph using DFS** * Returns a bool whether the graph contains a cycle.  
 
 *  **Detect cycle in a graph using Disjoint Sets** * Returns a bool whether the graph contains a cycle.  
+
+* **disjointSet** [http://www.geeksforgeeks.org/union-find/](Union Find)
